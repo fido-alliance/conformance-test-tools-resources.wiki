@@ -1,5 +1,3 @@
-FIDO UAF 1.1: Conformance Testing API
----
 
 To perform conformance testing, server vendor must implement standardised API adapter. This document describes all API endpoints and their behaviour. This document is based and fully compliant with [Client and API specification](https://fidoalliance.org/specs/fido-uaf-v1.1-id-20170202/fido-uaf-client-api-transport-v1.1-id-20170202.html).
 
