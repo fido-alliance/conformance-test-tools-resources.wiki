@@ -10,8 +10,9 @@ For FIDO2:
 For UAF:
 
  - [Server](https://github.com/fido-alliance/conformance-test-tools-resources/wiki/UAF:-Server-tests)
+   + [Conformance Test API](https://github.com/fido-alliance/conformance-test-tools-resources/wiki/UAF:-Conformance-Testing-API)
  - [Client-Authenticator Combo](https://github.com/fido-alliance/conformance-test-tools-resources/wiki/UAF:-Client-ASM-Authenticator-Client-Authenticator-combo-tests)
- - [Client](https://github.com/fido-alliance/conformance-test-tools-resources/wiki/UAF:-Client-ASM-Authenticator-Client-Authenticator-combo-tests)
+ - [Client](https://github.com/fido-alliance/conformance-test-tools-resources/wiki/UAF:-ClienC-ASM-Authenticator-Client-Authenticator-combo-tests)
  - [ASM](https://github.com/fido-alliance/conformance-test-tools-resources/wiki/UAF:-Client-ASM-Authenticator-Client-Authenticator-combo-tests)
 
 For U2F:
