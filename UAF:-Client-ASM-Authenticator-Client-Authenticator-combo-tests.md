@@ -1,0 +1,1 @@
+Running UAF tests for Client, ASM+Authenticator, or Client+Authenticator Combo
