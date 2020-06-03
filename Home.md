@@ -1,1 +1,19 @@
 Welcome to the Certification Conformance Test Tools wiki!
+
+For FIDO2:
+
+ - [Server](https://github.com/fido-alliance/conformance-test-tools-resources/wiki/FIDO2:-Server-tests)
+ - [Security key](https://github.com/fido-alliance/conformance-test-tools-resources/wiki/FIDO2:-Security-Key-tests)
+ - [Platform](https://github.com/fido-alliance/conformance-test-tools-resources/wiki/FIDO2:-Platform-authenticator-tests)
+
+For UAF:
+
+ - [Server](https://github.com/fido-alliance/conformance-test-tools-resources/wiki/UAF:-Server-tests)
+ - [Client-Authenticator Combo](https://github.com/fido-alliance/conformance-test-tools-resources/wiki/UAF:-Client-ASM-Authenticator-Client-Authenticator-combo-tests)
+ - [Client](https://github.com/fido-alliance/conformance-test-tools-resources/wiki/UAF:-Client-ASM-Authenticator-Client-Authenticator-combo-tests)
+ - [ASM](https://github.com/fido-alliance/conformance-test-tools-resources/wiki/UAF:-Client-ASM-Authenticator-Client-Authenticator-combo-tests)
+
+For U2F:
+
+ - [Server](https://github.com/fido-alliance/conformance-test-tools-resources/wiki/U2F:-Server-tests)
+ - [Security key](https://github.com/fido-alliance/conformance-test-tools-resources/wiki/U2F:-Security-Key-tests)
