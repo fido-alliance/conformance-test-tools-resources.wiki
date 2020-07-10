@@ -342,7 +342,7 @@ If you have any question, issue or suggestions regarding this document, please e
 * **Sample Call:**
 
     ```javascript
-        fetch('/get', {
+        fetch('/respond', {
             method  : 'POST',
             credentials : 'same-origin',
             headers : {
